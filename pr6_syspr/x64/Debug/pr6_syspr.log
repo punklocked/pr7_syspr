@@ -1,0 +1,3 @@
+﻿  pr6_syspr.cpp
+C:\Users\Eblan\Desktop\pr6_syspr\pr6_syspr\pr6_syspr.cpp(143,13): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr6_syspr.vcxproj -> C:\Users\Eblan\Desktop\pr6_syspr\x64\Debug\pr6_syspr.exe
